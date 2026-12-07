@@ -1,0 +1,12 @@
+test_corrupt_second_store_rolls_back (test_stage.StageTests.test_corrupt_second_store_rolls_back) ... ok
+test_existing_destination_rejected (test_stage.StageTests.test_existing_destination_rejected) ... ok
+test_no_confirmation (test_stage.StageTests.test_no_confirmation) ... ok
+test_roundtrip (test_stage.StageTests.test_roundtrip) ... ok
+test_same_file_rejected (test_stage.StageTests.test_same_file_rejected) ... ok
+test_unknown_profile_blocks (test_stage.StageTests.test_unknown_profile_blocks) ... ok
+test_unknown_schema_blocks (test_stage.StageTests.test_unknown_schema_blocks) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.109s
+
+OK

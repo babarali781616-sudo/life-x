@@ -1,0 +1,4 @@
+1f072a6d91c831900149d7061614b06a2453076f0a81ca79ea8a19abce500a7c  BabarSuite-Ventura.zip
+b45f861188a9ecea7c14dffa97bcd76713c16bbe0d936d6f7e6683aba130c000  ClassPilotPro.zip
+No errors detected in compressed data of ClassPilotPro.zip.
+No errors detected in compressed data of BabarSuite-Ventura.zip.

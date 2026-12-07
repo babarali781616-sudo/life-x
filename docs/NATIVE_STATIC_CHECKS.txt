@@ -1,0 +1,3 @@
+Swift frontend syntax parse: PASS (native source, no Apple SDK type check).
+Integrated portable model subset: PASS (Swift 6.2.1, Swift 5 language mode, Linux).
+Rehearsal build script bash syntax: PASS.

@@ -1,0 +1,9 @@
+LIFE X source handover manifest
+Prepared: 2026-12-07
+Source root: LifeX-Engineering/
+Database backup: none. No live user database was accessed.
+Git: no Git repository detected at the project root.
+Archive scope: project files, historical source archives, milestone checkpoints, tests and documentation. Generated build caches are excluded.
+Project file count: 252
+ZIP CRC validation: passed.
+Archive SHA-256: see /workspace/LIFE-X-Handover-Backup.sha256

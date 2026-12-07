@@ -1,0 +1,110 @@
+Building for debugging...
+[0/17] Write sources
+[4/17] Write swift-version--1BA0962812E73E12.txt
+[6/26] Compiling ClassPilotCore Reports.swift
+[7/26] Compiling ClassPilotCore CalendarDay.swift
+[8/27] Compiling ClassPilotCore Validation.swift
+[9/27] Compiling ClassPilotCore Records.swift
+[10/27] Emitting module ClassPilotCore
+[11/27] Compiling ClassPilotCore Backup.swift
+[12/28] Emitting module SuiteCore
+[13/28] Compiling SuiteCore Database.swift
+[14/28] Compiling SuiteCore Models.swift
+[15/28] Compiling SuiteCore Seed.swift
+[17/29] Wrapping AST for ClassPilotCore for debugging
+[18/33] Wrapping AST for SuiteCore for debugging
+[20/35] Compiling ClassPilotCoreTests BackupStoreTests.swift
+[21/35] Compiling ClassPilotCoreTests AttendanceFoodTests.swift
+[22/35] Emitting module ClassPilotCoreTests
+[23/35] Compiling ClassPilotCoreTests CreatineTests.swift
+[25/36] Compiling SuiteCoreTests SuiteCoreTests.swift
+[26/36] Emitting module SuiteCoreTests
+[26/37] Wrapping AST for ClassPilotCoreTests for debugging
+[28/37] /mnt/data/LifeX-Engineering/BaselineTests/.build/x86_64-unknown-linux-gnu/debug/LegacyBaselinePackageDiscoveredTests.derived/all-discovered-tests.swift
+[29/37] Write sources
+[30/37] Wrapping AST for SuiteCoreTests for debugging
+[32/41] Compiling LegacyBaselinePackageDiscoveredTests ClassPilotCoreTests.swift
+[33/41] Emitting module LegacyBaselinePackageDiscoveredTests
+[34/41] Compiling LegacyBaselinePackageDiscoveredTests SuiteCoreTests.swift
+[35/41] Compiling LegacyBaselinePackageDiscoveredTests all-discovered-tests.swift
+[36/42] /mnt/data/LifeX-Engineering/BaselineTests/.build/x86_64-unknown-linux-gnu/debug/LegacyBaselinePackageTests.derived/runner.swift
+[37/42] Write sources
+[38/42] Wrapping AST for LegacyBaselinePackageDiscoveredTests for debugging
+[40/44] Emitting module LegacyBaselinePackageTests
+[41/44] Compiling LegacyBaselinePackageTests runner.swift
+[42/45] Wrapping AST for LegacyBaselinePackageTests for debugging
+[43/45] Write Objects.LinkFileList
+[44/45] Linking LegacyBaselinePackageTests.xctest
+Build complete! (9.65s)
+Test Suite 'All tests' started at 2026-11-26 17:19:35.831
+Test Suite 'debug.xctest' started at 2026-11-26 17:19:35.833
+Test Suite 'SuiteCoreTests' started at 2026-11-26 17:19:35.833
+Test Case 'SuiteCoreTests.testActiveEnergyAndPerformedVolume' started at 2026-11-26 17:19:35.833
+Test Case 'SuiteCoreTests.testActiveEnergyAndPerformedVolume' passed (0.001 seconds)
+Test Case 'SuiteCoreTests.testDatabaseTwoConnectionsRollbackAndRoundtrip' started at 2026-11-26 17:19:35.834
+Test Case 'SuiteCoreTests.testDatabaseTwoConnectionsRollbackAndRoundtrip' passed (0.019 seconds)
+Test Case 'SuiteCoreTests.testFoodScalingSnapshotAndSharedMealCheck' started at 2026-11-26 17:19:35.853
+Test Case 'SuiteCoreTests.testFoodScalingSnapshotAndSharedMealCheck' passed (0.0 seconds)
+Test Case 'SuiteCoreTests.testInvalidDataRejected' started at 2026-11-26 17:19:35.853
+Test Case 'SuiteCoreTests.testInvalidDataRejected' passed (0.0 seconds)
+Test Case 'SuiteCoreTests.testPlansAndMealWeights' started at 2026-11-26 17:19:35.854
+Test Case 'SuiteCoreTests.testPlansAndMealWeights' passed (0.001 seconds)
+Test Case 'SuiteCoreTests.testRankDeduplicatesAndUndo' started at 2026-11-26 17:19:35.854
+Test Case 'SuiteCoreTests.testRankDeduplicatesAndUndo' passed (0.0 seconds)
+Test Suite 'SuiteCoreTests' passed at 2026-11-26 17:19:35.854
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.022 (0.022) seconds
+Test Suite 'AttendanceFoodTests' started at 2026-11-26 17:19:35.854
+Test Case 'AttendanceFoodTests.testBoundaries' started at 2026-11-26 17:19:35.855
+Test Case 'AttendanceFoodTests.testBoundaries' passed (0.001 seconds)
+Test Case 'AttendanceFoodTests.testExactBoundaryAcrossThresholds' started at 2026-11-26 17:19:35.855
+Test Case 'AttendanceFoodTests.testExactBoundaryAcrossThresholds' passed (0.116 seconds)
+Test Case 'AttendanceFoodTests.testFreeMealAndMoneyPrecision' started at 2026-11-26 17:19:35.971
+Test Case 'AttendanceFoodTests.testFreeMealAndMoneyPrecision' passed (0.001 seconds)
+Test Case 'AttendanceFoodTests.testImpossibleAndRecovery' started at 2026-11-26 17:19:35.972
+Test Case 'AttendanceFoodTests.testImpossibleAndRecovery' passed (0.0 seconds)
+Test Case 'AttendanceFoodTests.testMainMealDuplicateAndFreeRepeatRules' started at 2026-11-26 17:19:35.972
+Test Case 'AttendanceFoodTests.testMainMealDuplicateAndFreeRepeatRules' passed (0.0 seconds)
+Test Case 'AttendanceFoodTests.testMessOutsideAndSkipped' started at 2026-11-26 17:19:35.972
+Test Case 'AttendanceFoodTests.testMessOutsideAndSkipped' passed (0.0 seconds)
+Test Case 'AttendanceFoodTests.testSafeNowAndSemesterAllowance' started at 2026-11-26 17:19:35.972
+Test Case 'AttendanceFoodTests.testSafeNowAndSemesterAllowance' passed (0.0 seconds)
+Test Case 'AttendanceFoodTests.testSameDaySessionsRemainIndependent' started at 2026-11-26 17:19:35.973
+Test Case 'AttendanceFoodTests.testSameDaySessionsRemainIndependent' passed (0.0 seconds)
+Test Suite 'AttendanceFoodTests' passed at 2026-11-26 17:19:35.973
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.119 (0.119) seconds
+Test Suite 'BackupStoreTests' started at 2026-11-26 17:19:35.973
+Test Case 'BackupStoreTests.testLegacyV1PreservesOtherModulesOnMerge' started at 2026-11-26 17:19:35.973
+Test Case 'BackupStoreTests.testLegacyV1PreservesOtherModulesOnMerge' passed (0.001 seconds)
+Test Case 'BackupStoreTests.testLegacyV2SourceAndPriceMigration' started at 2026-11-26 17:19:35.974
+Test Case 'BackupStoreTests.testLegacyV2SourceAndPriceMigration' passed (0.001 seconds)
+Test Case 'BackupStoreTests.testMergeRejectsChangedOwnerOrConflictingSkip' started at 2026-11-26 17:19:35.975
+Test Case 'BackupStoreTests.testMergeRejectsChangedOwnerOrConflictingSkip' passed (0.101 seconds)
+Test Case 'BackupStoreTests.testNativeV3KeepsOutsideAndSeedsProfiles' started at 2026-11-26 17:19:36.075
+Test Case 'BackupStoreTests.testNativeV3KeepsOutsideAndSeedsProfiles' passed (0.001 seconds)
+Test Case 'BackupStoreTests.testRejectsMalformedInputs' started at 2026-11-26 17:19:36.076
+Test Case 'BackupStoreTests.testRejectsMalformedInputs' passed (0.006 seconds)
+Test Case 'BackupStoreTests.testV4LosslessAndIdempotent' started at 2026-11-26 17:19:36.082
+Test Case 'BackupStoreTests.testV4LosslessAndIdempotent' passed (0.002 seconds)
+Test Suite 'BackupStoreTests' passed at 2026-11-26 17:19:36.083
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.11 (0.11) seconds
+Test Suite 'CreatineTests' started at 2026-11-26 17:19:36.083
+Test Case 'CreatineTests.testIdentityAndAmountValidation' started at 2026-11-26 17:19:36.083
+Test Case 'CreatineTests.testIdentityAndAmountValidation' passed (0.0 seconds)
+Test Case 'CreatineTests.testLocalMidnightTravelAndLeapDays' started at 2026-11-26 17:19:36.084
+Test Case 'CreatineTests.testLocalMidnightTravelAndLeapDays' passed (0.001 seconds)
+Test Case 'CreatineTests.testMissingTodayAndGaps' started at 2026-11-26 17:19:36.084
+Test Case 'CreatineTests.testMissingTodayAndGaps' passed (0.0 seconds)
+Test Case 'CreatineTests.testSkipConflictsRequireConsentBothWays' started at 2026-11-26 17:19:36.085
+Test Case 'CreatineTests.testSkipConflictsRequireConsentBothWays' passed (0.0 seconds)
+Test Case 'CreatineTests.testSplitDosesAndIndependentPeople' started at 2026-11-26 17:19:36.085
+Test Case 'CreatineTests.testSplitDosesAndIndependentPeople' passed (0.001 seconds)
+Test Suite 'CreatineTests' passed at 2026-11-26 17:19:36.086
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+Test Suite 'debug.xctest' passed at 2026-11-26 17:19:36.086
+	 Executed 25 tests, with 0 failures (0 unexpected) in 0.253 (0.253) seconds
+Test Suite 'All tests' passed at 2026-11-26 17:19:36.086
+	 Executed 25 tests, with 0 failures (0 unexpected) in 0.253 (0.253) seconds
+◇ Test run started.
+↳ Testing Library Version: 6.2.1 (c9d57c83568b06d)
+↳ Target Platform: x86_64-unknown-linux-gnu
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.

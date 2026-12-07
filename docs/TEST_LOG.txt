@@ -1,0 +1,87 @@
+Building for debugging...
+[0/3] Write sources
+[1/3] Write swift-version--1BA0962812E73E12.txt
+[3/5] Compiling LifeXCore Journal.swift
+[4/5] Emitting module LifeXCore
+[5/7] Write Objects.LinkFileList
+[6/7] Linking LifeXCorePackageTests.xctest
+Build complete! (1.05s)
+Test Suite 'All tests' started at 2026-11-26 17:21:08.989
+Test Suite 'debug.xctest' started at 2026-11-26 17:21:08.991
+Test Suite 'JournalTests' started at 2026-11-26 17:21:08.991
+Test Case 'JournalTests.testCorruptJournalNotReset' started at 2026-11-26 17:21:08.991
+Test Case 'JournalTests.testCorruptJournalNotReset' passed (0.004 seconds)
+Test Case 'JournalTests.testDateOverridesRemainDistinct' started at 2026-11-26 17:21:08.995
+Test Case 'JournalTests.testDateOverridesRemainDistinct' passed (0.001 seconds)
+Test Case 'JournalTests.testJournalRoundTripAndEdit' started at 2026-11-26 17:21:08.996
+Test Case 'JournalTests.testJournalRoundTripAndEdit' passed (0.005 seconds)
+Test Case 'JournalTests.testRejectInvalidDateAndMinutes' started at 2026-11-26 17:21:09.000
+Test Case 'JournalTests.testRejectInvalidDateAndMinutes' passed (0.0 seconds)
+Test Case 'JournalTests.testSubscriptionHistory' started at 2026-11-26 17:21:09.000
+Test Case 'JournalTests.testSubscriptionHistory' passed (0.0 seconds)
+Test Suite 'JournalTests' passed at 2026-11-26 17:21:09.001
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.01 (0.01) seconds
+Test Suite 'PolicyTests' started at 2026-11-26 17:21:09.001
+Test Case 'PolicyTests.testAttendanceEmpty' started at 2026-11-26 17:21:09.001
+Test Case 'PolicyTests.testAttendanceEmpty' passed (0.0 seconds)
+Test Case 'PolicyTests.testAttendanceExactBoundary' started at 2026-11-26 17:21:09.001
+Test Case 'PolicyTests.testAttendanceExactBoundary' passed (0.0 seconds)
+Test Case 'PolicyTests.testAttendanceExample' started at 2026-11-26 17:21:09.001
+Test Case 'PolicyTests.testAttendanceExample' passed (0.0 seconds)
+Test Case 'PolicyTests.testAttendanceInvalid' started at 2026-11-26 17:21:09.001
+Test Case 'PolicyTests.testAttendanceInvalid' passed (0.0 seconds)
+Test Case 'PolicyTests.testAttendanceUnreachable' started at 2026-11-26 17:21:09.001
+Test Case 'PolicyTests.testAttendanceUnreachable' passed (0.0 seconds)
+Test Case 'PolicyTests.testDuplicateCategoryAndInvalidInputs' started at 2026-11-26 17:21:09.001
+Test Case 'PolicyTests.testDuplicateCategoryAndInvalidInputs' passed (0.0 seconds)
+Test Case 'PolicyTests.testExcludedAndCapped' started at 2026-11-26 17:21:09.002
+Test Case 'PolicyTests.testExcludedAndCapped' passed (0.0 seconds)
+Test Case 'PolicyTests.testExcusedPolicy' started at 2026-11-26 17:21:09.002
+Test Case 'PolicyTests.testExcusedPolicy' passed (0.0 seconds)
+Test Case 'PolicyTests.testFoodTotals' started at 2026-11-26 17:21:09.002
+Test Case 'PolicyTests.testFoodTotals' passed (0.0 seconds)
+Test Case 'PolicyTests.testFoodValidation' started at 2026-11-26 17:21:09.002
+Test Case 'PolicyTests.testFoodValidation' passed (0.0 seconds)
+Test Case 'PolicyTests.testLeapYear' started at 2026-11-26 17:21:09.002
+Test Case 'PolicyTests.testLeapYear' passed (0.0 seconds)
+Test Case 'PolicyTests.testNoRankWithoutLogs' started at 2026-11-26 17:21:09.002
+Test Case 'PolicyTests.testNoRankWithoutLogs' passed (0.0 seconds)
+Test Case 'PolicyTests.testPendingAndCoverage' started at 2026-11-26 17:21:09.003
+Test Case 'PolicyTests.testPendingAndCoverage' passed (0.0 seconds)
+Test Case 'PolicyTests.testRankBoundaries' started at 2026-11-26 17:21:09.003
+Test Case 'PolicyTests.testRankBoundaries' passed (0.0 seconds)
+Test Case 'PolicyTests.testRankingExample' started at 2026-11-26 17:21:09.003
+Test Case 'PolicyTests.testRankingExample' passed (0.0 seconds)
+Test Case 'PolicyTests.testStudyStreak' started at 2026-11-26 17:21:09.003
+Test Case 'PolicyTests.testStudyStreak' passed (0.0 seconds)
+Test Case 'PolicyTests.testSubscriptionBoundaries' started at 2026-11-26 17:21:09.003
+Test Case 'PolicyTests.testSubscriptionBoundaries' passed (0.0 seconds)
+Test Case 'PolicyTests.testSubscriptionExample' started at 2026-11-26 17:21:09.004
+Test Case 'PolicyTests.testSubscriptionExample' passed (0.0 seconds)
+Test Case 'PolicyTests.testWeightedAggregate' started at 2026-11-26 17:21:09.004
+Test Case 'PolicyTests.testWeightedAggregate' passed (0.0 seconds)
+Test Suite 'PolicyTests' passed at 2026-11-26 17:21:09.004
+	 Executed 19 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+Test Suite 'TimetableTests' started at 2026-11-26 17:21:09.004
+Test Case 'TimetableTests.testFreePeriodReallocation' started at 2026-11-26 17:21:09.004
+Test Case 'TimetableTests.testFreePeriodReallocation' passed (0.0 seconds)
+Test Case 'TimetableTests.testOverlapAndGap' started at 2026-11-26 17:21:09.004
+Test Case 'TimetableTests.testOverlapAndGap' passed (0.0 seconds)
+Test Case 'TimetableTests.testRejectClassOverlap' started at 2026-11-26 17:21:09.004
+Test Case 'TimetableTests.testRejectClassOverlap' passed (0.0 seconds)
+Test Case 'TimetableTests.testWeekday' started at 2026-11-26 17:21:09.004
+Test Case 'TimetableTests.testWeekday' passed (0.0 seconds)
+Test Case 'TimetableTests.testWeekend' started at 2026-11-26 17:21:09.005
+Test Case 'TimetableTests.testWeekend' passed (0.0 seconds)
+Test Case 'TimetableTests.testWeekly' started at 2026-11-26 17:21:09.005
+Test Case 'TimetableTests.testWeekly' passed (0.0 seconds)
+Test Suite 'TimetableTests' passed at 2026-11-26 17:21:09.005
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'debug.xctest' passed at 2026-11-26 17:21:09.005
+	 Executed 30 tests, with 0 failures (0 unexpected) in 0.014 (0.014) seconds
+Test Suite 'All tests' passed at 2026-11-26 17:21:09.005
+	 Executed 30 tests, with 0 failures (0 unexpected) in 0.014 (0.014) seconds
+◇ Test run started.
+↳ Testing Library Version: 6.2.1 (c9d57c83568b06d)
+↳ Target Platform: x86_64-unknown-linux-gnu
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
